@@ -1,0 +1,58 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 267,
+        "width": 400
+    },
+    "objects": [
+        {
+            "id": 14195507,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:50:42.456Z",
+            "updatedAt": "2023-07-06T10:50:42.456Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        116,
+                        45
+                    ],
+                    [
+                        219,
+                        117
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14195506,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:50:42.454Z",
+            "updatedAt": "2023-07-06T10:50:42.454Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        94,
+                        104
+                    ],
+                    [
+                        191,
+                        153
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,202 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 400,
+        "width": 300
+    },
+    "objects": [
+        {
+            "id": 14194875,
+            "classId": 20406,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:45:26.867Z",
+            "updatedAt": "2023-07-06T10:45:26.867Z",
+            "tags": [],
+            "classTitle": "crosswalk",
+            "points": {
+                "exterior": [
+                    [
+                        172,
+                        164
+                    ],
+                    [
+                        188,
+                        189
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194874,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:45:26.866Z",
+            "updatedAt": "2023-07-06T10:45:26.866Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        157,
+                        157
+                    ],
+                    [
+                        174,
+                        201
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194873,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:45:26.866Z",
+            "updatedAt": "2023-07-06T10:45:26.866Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        144,
+                        176
+                    ],
+                    [
+                        155,
+                        204
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194872,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:45:26.865Z",
+            "updatedAt": "2023-07-06T10:45:26.865Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        87,
+                        231
+                    ],
+                    [
+                        98,
+                        247
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194871,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:45:26.865Z",
+            "updatedAt": "2023-07-06T10:45:26.865Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        59,
+                        238
+                    ],
+                    [
+                        63,
+                        245
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194870,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:45:26.865Z",
+            "updatedAt": "2023-07-06T10:45:26.865Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        69,
+                        219
+                    ],
+                    [
+                        73,
+                        227
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194869,
+            "classId": 20406,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:45:26.864Z",
+            "updatedAt": "2023-07-06T10:45:26.864Z",
+            "tags": [],
+            "classTitle": "crosswalk",
+            "points": {
+                "exterior": [
+                    [
+                        219,
+                        231
+                    ],
+                    [
+                        228,
+                        240
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194868,
+            "classId": 20406,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:45:26.863Z",
+            "updatedAt": "2023-07-06T10:45:26.863Z",
+            "tags": [],
+            "classTitle": "crosswalk",
+            "points": {
+                "exterior": [
+                    [
+                        127,
+                        236
+                    ],
+                    [
+                        132,
+                        242
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

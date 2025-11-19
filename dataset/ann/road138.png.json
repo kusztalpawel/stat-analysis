@@ -1,0 +1,34 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 300,
+        "width": 400
+    },
+    "objects": [
+        {
+            "id": 14194521,
+            "classId": 20406,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:42:50.320Z",
+            "updatedAt": "2023-07-06T10:42:50.320Z",
+            "tags": [],
+            "classTitle": "crosswalk",
+            "points": {
+                "exterior": [
+                    [
+                        170,
+                        68
+                    ],
+                    [
+                        227,
+                        125
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

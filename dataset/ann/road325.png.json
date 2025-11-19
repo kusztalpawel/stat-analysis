@@ -1,0 +1,58 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 400,
+        "width": 300
+    },
+    "objects": [
+        {
+            "id": 14195425,
+            "classId": 20405,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:49:47.098Z",
+            "updatedAt": "2023-07-06T10:49:47.098Z",
+            "tags": [],
+            "classTitle": "speedlimit",
+            "points": {
+                "exterior": [
+                    [
+                        99,
+                        165
+                    ],
+                    [
+                        151,
+                        218
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14195424,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:49:47.097Z",
+            "updatedAt": "2023-07-06T10:49:47.097Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        40,
+                        248
+                    ],
+                    [
+                        70,
+                        294
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

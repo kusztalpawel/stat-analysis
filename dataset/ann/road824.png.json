@@ -1,0 +1,106 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 400,
+        "width": 300
+    },
+    "objects": [
+        {
+            "id": 14194737,
+            "classId": 20404,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:44:28.929Z",
+            "updatedAt": "2023-07-06T10:44:28.930Z",
+            "tags": [],
+            "classTitle": "stop",
+            "points": {
+                "exterior": [
+                    [
+                        102,
+                        14
+                    ],
+                    [
+                        203,
+                        122
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194736,
+            "classId": 20406,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:44:28.929Z",
+            "updatedAt": "2023-07-06T10:44:28.929Z",
+            "tags": [],
+            "classTitle": "crosswalk",
+            "points": {
+                "exterior": [
+                    [
+                        209,
+                        170
+                    ],
+                    [
+                        286,
+                        282
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194735,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:44:28.928Z",
+            "updatedAt": "2023-07-06T10:44:28.928Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        146,
+                        153
+                    ],
+                    [
+                        222,
+                        349
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194734,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:44:28.927Z",
+            "updatedAt": "2023-07-06T10:44:28.927Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        86,
+                        233
+                    ],
+                    [
+                        135,
+                        368
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

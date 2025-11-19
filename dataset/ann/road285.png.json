@@ -1,0 +1,82 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 400,
+        "width": 300
+    },
+    "objects": [
+        {
+            "id": 14195474,
+            "classId": 20405,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:50:23.702Z",
+            "updatedAt": "2023-07-06T10:50:23.702Z",
+            "tags": [],
+            "classTitle": "speedlimit",
+            "points": {
+                "exterior": [
+                    [
+                        120,
+                        135
+                    ],
+                    [
+                        155,
+                        171
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14195473,
+            "classId": 20405,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:50:23.701Z",
+            "updatedAt": "2023-07-06T10:50:23.701Z",
+            "tags": [],
+            "classTitle": "speedlimit",
+            "points": {
+                "exterior": [
+                    [
+                        40,
+                        310
+                    ],
+                    [
+                        52,
+                        322
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14195472,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:50:23.700Z",
+            "updatedAt": "2023-07-06T10:50:23.700Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        35,
+                        322
+                    ],
+                    [
+                        43,
+                        338
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

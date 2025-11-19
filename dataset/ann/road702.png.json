@@ -1,0 +1,58 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 400,
+        "width": 300
+    },
+    "objects": [
+        {
+            "id": 14194562,
+            "classId": 20405,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:43:06.301Z",
+            "updatedAt": "2023-07-06T10:43:06.301Z",
+            "tags": [],
+            "classTitle": "speedlimit",
+            "points": {
+                "exterior": [
+                    [
+                        131,
+                        165
+                    ],
+                    [
+                        158,
+                        196
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194561,
+            "classId": 20405,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:43:06.300Z",
+            "updatedAt": "2023-07-06T10:43:06.300Z",
+            "tags": [],
+            "classTitle": "speedlimit",
+            "points": {
+                "exterior": [
+                    [
+                        131,
+                        213
+                    ],
+                    [
+                        158,
+                        243
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

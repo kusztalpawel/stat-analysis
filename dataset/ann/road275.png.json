@@ -1,0 +1,82 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 400,
+        "width": 300
+    },
+    "objects": [
+        {
+            "id": 14194365,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:41:48.989Z",
+            "updatedAt": "2023-07-06T10:41:48.989Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        243,
+                        268
+                    ],
+                    [
+                        299,
+                        375
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194364,
+            "classId": 20404,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:41:48.988Z",
+            "updatedAt": "2023-07-06T10:41:48.988Z",
+            "tags": [],
+            "classTitle": "stop",
+            "points": {
+                "exterior": [
+                    [
+                        100,
+                        133
+                    ],
+                    [
+                        162,
+                        196
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194363,
+            "classId": 20406,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:41:48.988Z",
+            "updatedAt": "2023-07-06T10:41:48.988Z",
+            "tags": [],
+            "classTitle": "crosswalk",
+            "points": {
+                "exterior": [
+                    [
+                        289,
+                        265
+                    ],
+                    [
+                        299,
+                        328
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

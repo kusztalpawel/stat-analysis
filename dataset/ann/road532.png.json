@@ -1,0 +1,106 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 400,
+        "width": 300
+    },
+    "objects": [
+        {
+            "id": 14195270,
+            "classId": 20406,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:48:49.415Z",
+            "updatedAt": "2023-07-06T10:48:49.415Z",
+            "tags": [],
+            "classTitle": "crosswalk",
+            "points": {
+                "exterior": [
+                    [
+                        65,
+                        306
+                    ],
+                    [
+                        84,
+                        328
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14195269,
+            "classId": 20406,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:48:49.415Z",
+            "updatedAt": "2023-07-06T10:48:49.415Z",
+            "tags": [],
+            "classTitle": "crosswalk",
+            "points": {
+                "exterior": [
+                    [
+                        196,
+                        304
+                    ],
+                    [
+                        210,
+                        323
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14195268,
+            "classId": 20406,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:48:49.413Z",
+            "updatedAt": "2023-07-06T10:48:49.413Z",
+            "tags": [],
+            "classTitle": "crosswalk",
+            "points": {
+                "exterior": [
+                    [
+                        115,
+                        319
+                    ],
+                    [
+                        128,
+                        336
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14195267,
+            "classId": 20405,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:48:49.412Z",
+            "updatedAt": "2023-07-06T10:48:49.412Z",
+            "tags": [],
+            "classTitle": "speedlimit",
+            "points": {
+                "exterior": [
+                    [
+                        172,
+                        216
+                    ],
+                    [
+                        223,
+                        267
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

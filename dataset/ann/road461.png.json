@@ -1,0 +1,82 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 400,
+        "width": 300
+    },
+    "objects": [
+        {
+            "id": 14194546,
+            "classId": 20405,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:42:50.326Z",
+            "updatedAt": "2023-07-06T10:42:50.326Z",
+            "tags": [],
+            "classTitle": "speedlimit",
+            "points": {
+                "exterior": [
+                    [
+                        97,
+                        184
+                    ],
+                    [
+                        175,
+                        263
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194545,
+            "classId": 20406,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:42:50.326Z",
+            "updatedAt": "2023-07-06T10:42:50.326Z",
+            "tags": [],
+            "classTitle": "crosswalk",
+            "points": {
+                "exterior": [
+                    [
+                        154,
+                        381
+                    ],
+                    [
+                        240,
+                        399
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14194544,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:42:50.325Z",
+            "updatedAt": "2023-07-06T10:42:50.325Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        93,
+                        367
+                    ],
+                    [
+                        143,
+                        399
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

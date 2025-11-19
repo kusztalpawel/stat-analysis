@@ -1,0 +1,34 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 400,
+        "width": 300
+    },
+    "objects": [
+        {
+            "id": 14195532,
+            "classId": 20405,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:50:48.840Z",
+            "updatedAt": "2023-07-06T10:50:48.840Z",
+            "tags": [],
+            "classTitle": "speedlimit",
+            "points": {
+                "exterior": [
+                    [
+                        177,
+                        151
+                    ],
+                    [
+                        228,
+                        200
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

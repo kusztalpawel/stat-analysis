@@ -1,0 +1,34 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 267,
+        "width": 400
+    },
+    "objects": [
+        {
+            "id": 14194326,
+            "classId": 20403,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:41:32.791Z",
+            "updatedAt": "2023-07-06T10:41:32.791Z",
+            "tags": [],
+            "classTitle": "trafficlight",
+            "points": {
+                "exterior": [
+                    [
+                        40,
+                        6
+                    ],
+                    [
+                        101,
+                        121
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

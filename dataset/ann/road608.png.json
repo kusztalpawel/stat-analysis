@@ -1,0 +1,58 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 400,
+        "width": 300
+    },
+    "objects": [
+        {
+            "id": 14195207,
+            "classId": 20405,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:48:08.685Z",
+            "updatedAt": "2023-07-06T10:48:08.685Z",
+            "tags": [],
+            "classTitle": "speedlimit",
+            "points": {
+                "exterior": [
+                    [
+                        77,
+                        305
+                    ],
+                    [
+                        107,
+                        337
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14195206,
+            "classId": 20406,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:48:08.685Z",
+            "updatedAt": "2023-07-06T10:48:08.685Z",
+            "tags": [],
+            "classTitle": "crosswalk",
+            "points": {
+                "exterior": [
+                    [
+                        49,
+                        318
+                    ],
+                    [
+                        77,
+                        343
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

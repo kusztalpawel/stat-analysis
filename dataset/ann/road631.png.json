@@ -1,0 +1,34 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 400,
+        "width": 300
+    },
+    "objects": [
+        {
+            "id": 14194910,
+            "classId": 20404,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:45:51.704Z",
+            "updatedAt": "2023-07-06T10:45:51.704Z",
+            "tags": [],
+            "classTitle": "stop",
+            "points": {
+                "exterior": [
+                    [
+                        146,
+                        137
+                    ],
+                    [
+                        178,
+                        168
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

@@ -1,0 +1,82 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 400,
+        "width": 300
+    },
+    "objects": [
+        {
+            "id": 14195243,
+            "classId": 20405,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:48:29.059Z",
+            "updatedAt": "2023-07-06T10:48:29.059Z",
+            "tags": [],
+            "classTitle": "speedlimit",
+            "points": {
+                "exterior": [
+                    [
+                        161,
+                        219
+                    ],
+                    [
+                        181,
+                        240
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14195242,
+            "classId": 20405,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:48:29.058Z",
+            "updatedAt": "2023-07-06T10:48:29.058Z",
+            "tags": [],
+            "classTitle": "speedlimit",
+            "points": {
+                "exterior": [
+                    [
+                        93,
+                        230
+                    ],
+                    [
+                        108,
+                        246
+                    ]
+                ],
+                "interior": []
+            }
+        },
+        {
+            "id": 14195241,
+            "classId": 20406,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "iw@datasetninja.com",
+            "createdAt": "2023-07-06T10:48:29.058Z",
+            "updatedAt": "2023-07-06T10:48:29.058Z",
+            "tags": [],
+            "classTitle": "crosswalk",
+            "points": {
+                "exterior": [
+                    [
+                        117,
+                        211
+                    ],
+                    [
+                        136,
+                        229
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}
