@@ -11,7 +11,6 @@ from copy import deepcopy
 
 from PIL.ImagePath import Path
 
-
 def horizontal_flip(aug_img, aug_json):
     aug_img = ImageOps.mirror(aug_img)
     width = aug_img.width
@@ -60,7 +59,7 @@ def rotation(aug_img, aug_json):
     w, h = aug_img.size
     rotated_img = aug_img.rotate(-angle_deg, expand=True)
     new_w, new_h = rotated_img.size
-    aug_json["size"] = new_w, new_h
+    aug_json["size"] = {"width": new_w, "height": new_h}
 
     for obj in aug_json["objects"]:
         x_min, y_min = obj["points"]["exterior"][0]
@@ -74,7 +73,7 @@ def rotation(aug_img, aug_json):
 
 def gaussian(aug_img):
     img = cv2.cvtColor(np.array(aug_img), cv2.COLOR_RGBA2BGR)
-    gauss = np.random.normal(0, 2, (img.shape[0], img.shape[1]))
+    gauss = np.random.normal(0, 15, (img.shape[0], img.shape[1]))
 
     noisy_image = np.zeros(img.shape, np.float32)
 
@@ -82,7 +81,7 @@ def gaussian(aug_img):
     noisy_image[:, :, 1] = img[:, :, 1] + gauss
     noisy_image[:, :, 2] = img[:, :, 2] + gauss
 
-    noisy_image = noisy_image.astype(np.uint8)
+    noisy_image = np.clip(noisy_image, 0, 255).astype(np.uint8)
 
     rgb = cv2.cvtColor(noisy_image, cv2.COLOR_BGR2RGB)
     pil_img = Image.fromarray(rgb)
@@ -175,22 +174,33 @@ def shift_image_and_bboxes(img: Image.Image, json_data: dict, shift_x: int, shif
 
     return new_img, json_data
 
-def augment_image_and_json(image_path, json_path, output_dir, class_counts):
+def augment_image_and_json(image_path, json_path, output_dir, class_counts, repetition_number):
     img = Image.open(image_path)
     with open(json_path) as f:
         data = json.load(f)
 
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    aug_variants = [
+    one_time_variants = [
         "flip_horizontal",
-        "flip_vertical",
+        "flip_vertical"
+    ]
+
+    many_time_variants = [
         "rotate",
         "brightness",
         "zoom",
         "shift",
         "gaussian_noise"
     ]
+
+    aug_variants = []
+    aug_variants.extend(one_time_variants)
+
+    for i in range(repetition_number):
+        aug_variants.extend(many_time_variants)
+
+    suffix_counters = {}
 
     for aug in aug_variants:
         aug_img = img.copy()
@@ -212,14 +222,20 @@ def augment_image_and_json(image_path, json_path, output_dir, class_counts):
         elif aug == "shift":
             aug_img, aug_json = shift_image_and_bboxes(aug_img, aug_json, random.randint(0, 40), random.randint(0, 40))
 
-        """for obj in aug_json["objects"]:
-            if obj["id"] == 14195125:
-                show_image_with_bboxes(aug_img, obj["points"]["exterior"])"""
+        if suffix not in suffix_counters:
+            suffix_counters[suffix] = 1
+        else:
+            suffix_counters[suffix] += 1
 
-        new_image_name = f"{image_path.stem}_{suffix}{image_path.suffix}"
+        repetition_suffix = suffix_counters[suffix]
+
+        new_image_name = f"{image_path.stem}_{suffix}_{repetition_suffix}{image_path.suffix}"
         aug_img.save(output_dir / new_image_name)
 
-        new_json_name = f"{json_path.stem}_{suffix}.json"
+        name = json_path.stem
+        base_name = name.split(".")[0]
+
+        new_json_name = f"{base_name}_{suffix}_{repetition_suffix}.json"
         with open(output_dir / new_json_name, "w") as f:
             json.dump(aug_json, f, indent=4)
 
@@ -241,13 +257,23 @@ def show_image_with_bboxes(img: Image.Image, bbox_list):
 
     img.show()
 
-def augment(images_dir, jsons_dir, augmented_dir, output_dir: Path):
+def augment(class_count, images_dir, jsons_dir, augmented_dir, output_dir: Path):
+    biggest_group = max(class_count.values())
     class_counts = {}
     output_dir.mkdir(parents=True, exist_ok=True)
     for img_path in sorted(images_dir.glob("*.png")):
         json_path = jsons_dir / f"{img_path.stem}.png.json"
         if json_path.exists():
-            augment_image_and_json(img_path, json_path, augmented_dir, class_counts)
+            with open(json_path) as f:
+                data = json.load(f)
+            r_values = [
+                round(biggest_group / class_count[obj["classTitle"]])
+                for obj in data["objects"]
+                if class_count.get(obj["classTitle"], 0) > 0
+            ]
+            repetitions_number = 1 if 1 in r_values else int(max(r_values, default=1) * 1.5)
+
+            augment_image_and_json(img_path, json_path, augmented_dir, class_counts, repetitions_number)
 
     df_counts = pd.DataFrame([
         {"classTitle": k, "count": v} for k, v in sorted(class_counts.items(), key=lambda x: x[0])

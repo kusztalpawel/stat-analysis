@@ -7,7 +7,6 @@ from pandas import DataFrame
 
 VALID_IMAGE_EXT = {".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff", ".webp"}
 
-
 def load_meta(meta_path: Path) -> Dict[int, str]:
     with meta_path.open("r", encoding="utf-8") as f:
         meta = json.load(f)
@@ -189,7 +188,7 @@ def analyze_dataset(root: Path, output_dir: Path) -> tuple[
     return df_counts, img_map, json_map, class_counts, invalid_records
 
 def main():
-    root = Path("dataset")
+    root = Path("raw_dataset")
     output = Path("output")
 
     analyze_dataset(root, output)

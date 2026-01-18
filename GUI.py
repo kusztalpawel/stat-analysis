@@ -10,14 +10,30 @@ from matplotlib.figure import Figure
 
 from analyze import analyze_dataset
 from augmentation import augment
+from data_load import load_json_yolo
+from data_load import show_yolo_bbox
+from prepare_dataset import prepare_dataset
+from prepare_dataset import kfold
+from yolo import yolo_learning
 
-root_dir = Path("dataset")
+root_dir = Path("raw_dataset")
 images_dir = root_dir / "img"
 jsons_dir = root_dir / "ann"
 augmented_dir = root_dir / "augmented"
 
+is_analysis_done = False
+
 class_counts = {}
 class_counts_aug = {}
+
+class_names = {
+    20403: "trafficlight",
+    20404: "stop",
+    20405: "speedlimit",
+    20406: "crosswalk",
+}
+
+folds = []
 
 def run_analysis():
     global class_counts
@@ -37,22 +53,29 @@ def run_analysis():
 
         result_text.insert(tk.END, "\nMore info in csv files\n")
 
+        global is_analysis_done
+        is_analysis_done = True
+
         result_text.config(state="disabled")
     except Exception as e:
         messagebox.showerror("Błąd", str(e))
 
 def run_augmentation():
     global class_counts_aug
-    try:
-        class_counts_aug = augment(images_dir, jsons_dir, augmented_dir, Path("output"))
+    if is_analysis_done:
+        try:
+            class_counts_aug = augment(class_counts, images_dir, jsons_dir, augmented_dir, Path("output"))
 
-        result_text.config(state="normal")
-        result_text.delete("1.0", tk.END)
-        result_text.insert(tk.END, "Augmentation success\n")
+            result_text.config(state="normal")
+            result_text.delete("1.0", tk.END)
+            result_text.insert(tk.END, "Augmentation success\n")
 
-        result_text.config(state="disabled")
-    except Exception as e:
-        messagebox.showerror("Błąd", str(e))
+            result_text.config(state="disabled")
+        except Exception as e:
+            messagebox.showerror("Błąd", str(e))
+    else:
+        messagebox.showwarning("Błąd",
+                               "Najpierw wykonaj analizę!")
 
 def run_visualisation():
     global class_counts, class_counts_aug
@@ -152,6 +175,16 @@ def show_sample_images():
         label_aug.image = tk_aug
         label_aug.pack(side="left", padx=5, pady=5)
 
+def yolo():
+    df = load_json_yolo(augmented_dir)
+    #selected_rows = df[df["image"] == "raw_dataset\\augmented\\road4_brightness_1.png"]
+    #print(selected_rows.to_string())
+    prepare_dataset(df,"dataset", class_names)
+    global folds
+    folds = kfold("dataset\\images\\train", "dataset\\labels\\train", "kfold", 5)
+
+def learning():
+    yolo_learning()
 
 root = tk.Tk()
 root.title("Static")
@@ -165,6 +198,28 @@ ttk.Style().theme_use('forest-dark')
 
 main_frame = tk.Frame(root, bg="#303030")
 main_frame.pack(fill="both", expand=True)
+
+exploratory_frame = tk.Frame(root, bg="#404040")
+
+def show_main():
+    exploratory_frame.pack_forget()
+    main_frame.pack(fill="both", expand=True)
+
+def show_exploratory():
+    main_frame.pack_forget()
+    exploratory_frame.pack(fill="both", expand=True)
+
+menu_bar = tk.Menu(root)
+
+file_menu = tk.Menu(menu_bar, tearoff=0)
+file_menu.add_command(label="Statyczna", command=show_main)
+file_menu.add_command(label="Eksploracyjna", command=show_exploratory)
+file_menu.add_separator()
+file_menu.add_command(label="Wyjście", command=root.quit)
+
+menu_bar.add_cascade(label="Menu", menu=file_menu)
+
+root.config(menu=menu_bar)
 
 button_frame = tk.Frame(main_frame, bg="#303030", padx=20, pady=20)
 button_frame.pack(side="left", fill="y")
@@ -207,5 +262,11 @@ charts_augment_frame = tk.Frame(charts_notebook, bg="#1E1E1E")
 charts_notebook.add(charts_augment_frame, text="Po")
 
 result_text.config(state="disabled")
+
+start_yolo_button = ttk.Button(exploratory_frame, text="YOLO", command=yolo, style="TButton")
+start_yolo_button.pack(pady=230)
+
+start_learning_button = ttk.Button(exploratory_frame, text="Ucz", command=learning, style="TButton")
+start_learning_button.pack(pady=10)
 
 root.mainloop()
