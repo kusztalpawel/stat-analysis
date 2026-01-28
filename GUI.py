@@ -11,7 +11,6 @@ from matplotlib.figure import Figure
 from analyze import analyze_dataset
 from augmentation import augment
 from data_load import load_json_yolo
-from data_load import show_yolo_bbox
 from prepare_dataset import prepare_dataset
 from prepare_dataset import kfold
 from yolo import yolo_training

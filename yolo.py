@@ -3,12 +3,11 @@ from ultralytics import YOLO
 
 def yolo_training():
     data_yaml_files = [
-        #"data1.yaml",
-        #"data2.yaml",
-        #"data3.yaml",
-        #"data4.yaml",
-        #"data5.yaml",
-        "data.yaml"
+        "data1.yaml",
+        "data2.yaml",
+        "data3.yaml",
+        "data4.yaml",
+        "data5.yaml",
     ]
 
     epochs = 5
@@ -23,8 +22,7 @@ def yolo_training():
             imgsz=img_size,
             device="cpu",
             project="runs_kfold",
-            #name=f"fold_{fold_idx}",
-            name=f"wynik",
+            name=f"fold_{fold_idx}",
             exist_ok=False,
             batch = 32,
             augment = False,
