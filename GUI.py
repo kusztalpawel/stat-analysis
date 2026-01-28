@@ -14,7 +14,8 @@ from data_load import load_json_yolo
 from data_load import show_yolo_bbox
 from prepare_dataset import prepare_dataset
 from prepare_dataset import kfold
-from yolo import yolo_learning
+from yolo import yolo_training
+from yolo import yolo_testing
 
 root_dir = Path("raw_dataset")
 images_dir = root_dir / "img"
@@ -183,8 +184,11 @@ def yolo():
     global folds
     folds = kfold("dataset\\images\\train", "dataset\\labels\\train", "kfold", 5)
 
-def learning():
-    yolo_learning()
+def train():
+    yolo_training()
+
+def test():
+    yolo_testing()
 
 root = tk.Tk()
 root.title("Static")
@@ -264,9 +268,12 @@ charts_notebook.add(charts_augment_frame, text="Po")
 result_text.config(state="disabled")
 
 start_yolo_button = ttk.Button(exploratory_frame, text="YOLO", command=yolo, style="TButton")
-start_yolo_button.pack(pady=230)
+start_yolo_button.pack(pady=20)
 
-start_learning_button = ttk.Button(exploratory_frame, text="Ucz", command=learning, style="TButton")
-start_learning_button.pack(pady=10)
+start_learning_button = ttk.Button(exploratory_frame, text="Ucz", command=train, style="TButton")
+start_learning_button.pack(pady=20)
+
+start_testing_button = ttk.Button(exploratory_frame, text="Testuj", command=test, style="TButton")
+start_testing_button.pack(pady=20)
 
 root.mainloop()

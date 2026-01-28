@@ -1,10 +1,7 @@
-path: kfold
-train:
-  - fold_1
-  - fold_2
-  - fold_3
-  - fold_4
-val: fold_0
+path: dataset
+
+train: images/train
+val: images/val
 
 nc: 4
 
